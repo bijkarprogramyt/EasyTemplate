@@ -1,4 +1,15 @@
-*{
+/* import (var.scss) */
+/* width and height var */
+/* 1px solid white border */
+/* 2px solid white border */
+/* uppercase letter */
+/* lowercase letter */
+/* comtainner border color */
+/* autoVal */
+/* reletive position */
+/* code height */
+/* left align */
+* {
   margin: 0;
   padding: 0;
 }
@@ -8,6 +19,7 @@ body {
   color: white;
   box-sizing: border-box;
   scroll-behavior: smooth;
+  font-family: sans-serif;
 }
 
 h1 {
@@ -82,7 +94,7 @@ p {
   margin: auto;
   border: 2px solid white;
   position: relative;
-  top: 18px;
+  top: 15px;
 }
 
 .hr1 {
@@ -102,6 +114,7 @@ p {
   overflow: scroll;
   background-color: #37373A;
 }
+
 .orange-btn .code {
   height: 200px;
   text-transform: lowercase;
@@ -135,3 +148,36 @@ p {
   top: 15px;
   letter-spacing: 2px;
 }
+
+/* yello button */
+.yellow-button {
+  width: 300px;
+  height: 300px;
+  background-color: #404047;
+  margin: auto;
+  border: 2px solid white;
+  position: relative;
+  top: 25px;
+  /* agar yellow button me p tag hota hei to */
+}
+.yellow-button .hr2 {
+  border: 2px solid white;
+}
+.yellow-button {
+  /* agar uske code hota hei to */
+}
+.yellow-button .code {
+  height: 200px;
+  text-transform: lowercase;
+  text-align: left;
+  border: 1px solid white;
+  width: 280px;
+  margin: auto;
+  padding-left: 8px;
+  position: relative;
+  top: 10px;
+  overflow: scroll;
+  background-color: #37373A;
+}
+
+/*# sourceMappingURL=style.css.map */

@@ -1,0 +1,172 @@
+/* import (var.scss) */
+
+@import "var.scss";
+
+*{
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #4A4C60;
+  color: white;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: sans-serif;
+}
+
+h1 {
+  text-align: center;
+}
+
+hr {
+  margin-top: 10px;
+}
+
+.greenBtnCode {
+  width: 300px;
+  height: 310px;
+  border: 2px solid white;
+  background-color: #404047;
+  margin: auto;
+  position: relative;
+  top: 20px;
+}
+
+.greenBtnCode,
+p {
+  text-transform: uppercase;
+  font-size: 15px;
+  text-align: center;
+  position: relative;
+  top: 5px;
+}
+
+.greenBtnCode hr {
+  border: 2px solid white;
+}
+
+.greenBtnCode .code {
+  height: 200px;
+  text-transform: lowercase;
+  text-align: left;
+  border: 1px solid white;
+  width: 280px;
+  margin: auto;
+  padding-left: 8px;
+  position: relative;
+  top: 10px;
+  overflow: scroll;
+  background-color: #37373A;
+}
+
+.outputBtn {
+  width: 120px;
+  height: 40px;
+  margin: auto;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  background-color: #0CBBA1;
+  text-transform: uppercase;
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  top: 15px;
+  letter-spacing: 2px;
+}
+
+.orange-btn {
+  width: 300px;
+  height: 300px;
+  background-color: #404047;
+  margin: auto;
+  border: 2px solid white;
+  position: relative;
+  top: 15px;
+}
+
+.hr1 {
+  border: 2px solid white;
+}
+
+.l .code {
+  height: 200px;
+  text-transform: lowercase;
+  text-align: left;
+  border: 1px solid white;
+  width: 280px;
+  margin: auto;
+  padding-left: 8px;
+  position: relative;
+  top: 10px;
+  overflow: scroll;
+  background-color: #37373A;
+}
+.orange-btn .code {
+  height: 200px;
+  text-transform: lowercase;
+  text-align: left;
+  border: 1px solid white;
+  width: 280px;
+  margin: auto;
+  padding-left: 8px;
+  position: relative;
+  top: 10px;
+  overflow: scroll;
+  background-color: #37373A;
+}
+
+#orangeBtn {
+  width: 120px;
+  height: 40px;
+  margin: auto;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  background-color: #FF851A;
+  text-transform: uppercase;
+  cursor: pointer;
+  user-select: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  top: 15px;
+  letter-spacing: 2px;
+}
+
+/* yello button */
+
+.yellow-button {
+  width: $containBorder;
+  height: $containBorder;
+  background-color: $containerBorderColor;
+  margin: $autoValue;
+  border: $towPxWhiteBorder;
+  position: $relPos;
+  top: 25px ;
+  /* agar yellow button me p tag hota hei to */
+  .hr2 {
+    border: $towPxWhiteBorder;
+  }
+  /* agar uske code hota hei to */
+  .code {
+    height: $codeH;
+    text-transform: $upperCaseLeter;
+    text-align: $leftAl;
+    border: 1px solid white;
+    width: 280px;
+    margin: auto;
+    padding-left: 8px;
+    position: relative;
+    top: 10px;
+    overflow: scroll;
+    background-color: #37373A;
+  }
+}
